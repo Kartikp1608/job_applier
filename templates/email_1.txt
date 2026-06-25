@@ -1,0 +1,18 @@
+Dear {HR_Name},
+
+I hope you are having a productive week.
+
+I am writing to express my interest in joining {Company} as a Data Scientist / AI Engineer. With a solid foundation in designing machine learning pipelines and deploying neural networks, I am eager to apply my technical background to your team's initiatives.
+
+My resume is attached to this email. Here are a few highlights of my profile:
+- Hands-on experience developing ML models and fine-tuning LLMs.
+- Proficiency in Python, SQL, and modern deep learning frameworks.
+- Strong problem-solving mindset with a focus on delivering business value through data.
+
+I would love to learn more about upcoming opportunities at {Company}. If you have a few minutes for a brief chat sometime next week, please let me know.
+
+Thank you for your time and consideration.
+
+Best regards,
+
+{Sender_Name}

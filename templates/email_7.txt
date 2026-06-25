@@ -1,0 +1,16 @@
+Hi {HR_Name},
+
+I hope this message finds you in good spirits.
+
+I am a Data Scientist & AI Engineer looking to bring my skills to {Company}. Given your company's reputation for engineering excellence, I am writing to explore potential opportunities to collaborate.
+
+Attached is my current resume. It details my work in:
+- Fine-tuning and deploying large language models (LLMs) and computer vision models.
+- Building and maintaining data pipelines and infrastructure.
+- Utilizing data analysis to drive optimization and business intelligence.
+
+I would love to learn more about the team's roadmap and how I might fit in. Would you be open to a 10-minute introductory call?
+
+Thanks so much for your time,
+
+{Sender_Name}

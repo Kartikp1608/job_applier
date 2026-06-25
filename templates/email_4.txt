@@ -1,0 +1,18 @@
+Dear {HR_Name},
+
+I hope this message finds you well.
+
+I am a technical professional specializing in Data Science and AI Engineering, and I am highly interested in speculative career opportunities at {Company}. Having read about your work, I believe my skill set aligns well with your team's culture and technical stack.
+
+Please find my resume attached. Some of my core strengths include:
+- Designing, training, and deploying machine learning and deep learning models.
+- Transforming messy, unstructured data into structured, actionable insights.
+- Writing clean, reusable, and optimized code for production environments.
+
+I would be grateful for the chance to introduce myself and discuss how I might support your team's objectives. Would you be open to a brief chat next week?
+
+Thank you for your time and guidance.
+
+Kind regards,
+
+{Sender_Name}

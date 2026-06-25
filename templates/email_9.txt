@@ -1,0 +1,16 @@
+Hi {HR_Name},
+
+I hope you are having a great week.
+
+I have been studying the engineering achievements at {Company} and would love to discuss joining your team as a Data Scientist or AI Engineer. I have hands-on experience in building and shipping data products and deep learning solutions.
+
+You will find my resume attached. Key aspects of my qualifications:
+- Python and SQL proficiency, along with ML libraries like scikit-learn, PyTorch, and TensorFlow.
+- Experience with NLP, LLM app development, and prompt engineering.
+- Dedication to writing robust, maintainable, and well-tested code.
+
+If there are any relevant openings, or if you are looking to build a pipeline, I would appreciate the chance to chat. Would you be free for a brief call next week?
+
+Best,
+
+{Sender_Name}

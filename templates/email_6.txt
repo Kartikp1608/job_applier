@@ -1,0 +1,16 @@
+Dear {HR_Name},
+
+I hope this email finds you well.
+
+I am reaching out to inquire about opportunities within the AI and Data Science teams at {Company}. I am a passionate engineer with a background in designing data systems, training machine learning models, and building AI applications.
+
+Key highlights of my background (resume attached):
+- Designing and implementing predictive and descriptive ML solutions.
+- Utilizing state-of-the-art NLP, computer vision, and LLM techniques.
+- Writing high-quality, production-ready Python and SQL code.
+
+I would appreciate the chance to discuss how my experience and skills can contribute to {Company}'s growth. Are you free for a short call next week?
+
+Best regards,
+
+{Sender_Name}

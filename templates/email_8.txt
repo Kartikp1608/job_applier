@@ -1,0 +1,16 @@
+Dear {HR_Name},
+
+I hope you are doing well.
+
+I am writing to express my interest in potential Data Science and AI Engineering roles at {Company}. My experience involves developing intelligent applications, applying advanced machine learning techniques, and extracting business insights from datasets.
+
+My resume is attached for your review. Highlights include:
+- Designing and training robust machine learning models.
+- Building systems with Generative AI and deep neural networks.
+- Implementing software engineering best practices for machine learning systems.
+
+I would welcome a brief conversation to explore how I could contribute to your team. Please let me know if you are free for a quick call sometime soon.
+
+Sincerely,
+
+{Sender_Name}

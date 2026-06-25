@@ -1,0 +1,16 @@
+Hi {HR_Name},
+
+I hope you're having a great day.
+
+I'm reaching out to introduce myself as a candidate for Data Scientist or AI Engineer positions at {Company}. I've been following your recent developments and would love to contribute to your engineering goals.
+
+I have attached my resume for your convenience. My background includes:
+- Building end-to-end ML products, from data collection to model deployment.
+- Integrating LLMs and generative AI tools into software applications.
+- Solving complex analysis problems using statistical methods and databases.
+
+If you have some time for a short call to discuss prospective opportunities, I would be delighted to connect. Thank you for your time.
+
+Warm regards,
+
+{Sender_Name}

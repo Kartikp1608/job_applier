@@ -1,0 +1,18 @@
+Dear {HR_Name},
+
+I hope this email finds you well.
+
+I have been following {Company}'s progress and am very impressed by the innovations your team is driving. I am reaching out speculatively to explore opportunities to join your engineering team as an AI Engineer or Data Scientist.
+
+My attached resume details my experience, which includes:
+- Engineering end-to-end data pipelines and building ML models.
+- Working with deep learning and generative AI models to solve real-world problems.
+- Partnering with cross-functional teams to build scalable data solutions.
+
+Whether there is a current opening or you are building a database of talent for future growth, I would welcome the chance to connect. Are you open to a short introductory call sometime soon?
+
+Thank you for your consideration.
+
+Best regards,
+
+{Sender_Name}

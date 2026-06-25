@@ -1,0 +1,18 @@
+Dear {HR_Name},
+
+I hope this email finds you well.
+
+I am writing to speculatively apply for Data Science / AI Engineering positions at {Company}. Given your company's focus on technology, I believe my background in statistical learning and artificial intelligence would align with your team's roadmap.
+
+My resume is attached for your evaluation. Some areas of my expertise:
+- Developing and deploying machine learning models to production.
+- Implementing generative AI solutions and fine-tuning neural networks.
+- Managing data workflows and carrying out descriptive and predictive analytics.
+
+I would love to arrange a brief introductory call to discuss how my skillset could support {Company}'s upcoming projects. Are you open to a 10-minute call next week?
+
+Thank you for your consideration.
+
+Warm regards,
+
+{Sender_Name}

@@ -1,0 +1,10 @@
+.env
+*.log
+cron.log
+__pycache__/
+.vscode/
+.idea/
+venv/
+env/
+token.json
+client_secret.json
